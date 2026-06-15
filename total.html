@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض إجمالي الطلبات</title>
+    <link rel="stylesheet" href="v.css"> <!-- تأكد من ربط ملف CSS -->
+    <style>
+    .pros{
+        display: flex;
+   justify-content: space-between;
+        
+        
+    }
+    .total{
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="hed">إجمالي الطلبات</div>
+    
+    <div class="ver"> 
+    
+    </div>
+
+    <dev class="pros">
+        <div class="f" id="heddd">
+            <strong>اسم الصنف</strong>
+        
+        </div>
+        <div class="f" id="hed2">
+            <strong>الكمية</strong>
+            
+        </div>
+        <div class="f" id="hed3">
+            <strong>السعر</strong>
+           
+        </div>
+    </dev>
+
+    <div class="total">
+        <strong>الإجمالي:</strong>
+        <div id="hed4"></div>
+         <button onclick="v()">طباعه الفاتوره</button>
+    </div>
+
+    
+
+    
+     <script src="Shopping_Application.js"></script>
+     <button onclick="g()">العوده الى الوراء</button>
+</body>
+</html>

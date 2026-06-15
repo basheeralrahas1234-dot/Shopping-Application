@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Shopping </title>
+    <link rel="stylesheet" href="v.css">
+</head>
+<body>
+    <div class="hed"> add a new Employe</div>
+    <div class="ver"><img src="sup.jpg" width="465px" height="180px"> </div>
+    <div class="pros">
+        <h1>يرجاء ادخال بيانات المطلوبه في الاسفل </h1>
+        
+        <form onsubmit="return takefood();">
+            <div class="f" >
+                <label for="name">الاسم</label>
+                <input type="text" id="name" placeholder="ادخل اسم المنتج " required>
+            </div>
+            <div class="f">
+                <label for="num">الكميه</label>
+                <input type="number" id="num" placeholder="ادخل الكميه" required>
+            </div>
+          
+            <button type="submit" >بيع</button>
+        </form>
+        <button onclick="totall()">طباعه الفاتوره</button>
+    </div>
+     <button onclick="g()">العوده الى الوراء</button>
+     <script src="Shopping_Application.js"></script>
+</body>
+</html>
